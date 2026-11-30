@@ -66,6 +66,7 @@ O *pipelining* é uma técnica de paralelismo que consiste na sobreposição das
 | **Busca**         | I1      | I2      | I3      |         |         |
 | **Decodificação** |         | I1      | I2      | I3      |         |
 | **Execução**      |         |         | I1      | I2      | I3      |
+
 *Exemplo de ciclo de execução de instruções na arquitetura Harvard*
 
 Neste exemplo, durante o terceiro ciclo, a primeira instrução (I1) está sendo executada, enquanto a segunda (I2) está sendo decodificada e a terceira (I3) está sendo buscada na memória de instruções.
