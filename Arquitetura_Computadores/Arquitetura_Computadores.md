@@ -1,4 +1,3 @@
-
 # Arquitetura e Organização de Computadores
 
 Para compreender a estrutura e o funcionamento dos computadores modernos, devemos analisar vários fatores, desde aspectos gerais, como o conceito de arquitetura de computadores, até a implementação prática desses modelos, além das características internas dos componentes. Para estabelecer os conceitos a serem compreendidos, pode-se aplicar a seguinte distinção:
@@ -35,5 +34,42 @@ O ciclo de execução de uma máquina de Von Neumann é composto por três etapa
 
 Refere-se à limitação na taxa de transferência de informações entre o processador e a memória. Como existe apenas um caminho (barramento) compartilhado para a transferência de instruções e dados, essas operações disputam o mesmo meio de comunicação, podendo fazer com que o processador precise aguardar a transferência das informações necessárias para continuar sua execução.
 
+### Arquitetura Harvard (1940)
 
-### Arquitetura Harvard
+A arquitetura Harvard é um modelo cuja característica central é a separação entre a memória de instruções e a memória de dados. Diferentemente do modelo Von Neumann, as instruções e os dados são armazenados em memórias independentes, contando com barramentos dedicados para seu acesso.
+
+Sua estrutura apresenta os mesmos componentes básicos do modelo Von Neumann, diferenciando-se principalmente pela organização das memórias e da estrutura de interconexão:
+
+- **Memória de Instruções:** Armazena as instruções dos programas, fornecendo-as à UC quando necessário.
+- **Memória de Dados:** Armazena os dados utilizados durante a execução dos programas.
+- **Estrutura de Interconexão:** Conjunto de barramentos independentes, destinados à transferência de instruções e dados entre o processador e suas respectivas memórias.
+
+![Modelo conceitual da arquitetura Harvard](imagens/Harvard.png)
+*Modelo conceitual Harvard*
+
+**Ciclo de execução de Harvard**
+
+Assim como no modelo Von Neumann, o ciclo de execução de uma máquina Harvard é composto por três etapas:
+
+1. **Busca:** Realiza a busca da instrução na memória de instruções.
+2. **Decodificação:** Interpreta a instrução recebida, identificando a operação a ser realizada e os dados ou registradores necessários para sua execução.
+3. **Execução:** Executa as instruções determinadas, acessando a memória de dados quando necessário.
+
+Entretanto, devido à independência das memórias e de seus respectivos barramentos, a busca de uma nova instrução pode ocorrer simultaneamente ao acesso aos dados de uma instrução anterior, favorecendo o uso da técnica de *pipelining*.
+
+**Pipelining**
+
+O *pipelining* é uma técnica de paralelismo que consiste na sobreposição das etapas do ciclo de execução de diferentes instruções, permitindo iniciar o processamento de uma nova instrução antes que a anterior seja concluída.
+
+| Etapa             | Ciclo 1 | Ciclo 2 | Ciclo 3 | Ciclo 4 | Ciclo 5 |
+| ----------------- | ------- | ------- | ------- | ------- | ------- |
+| **Busca**         | I1      | I2      | I3      |         |         |
+| **Decodificação** |         | I1      | I2      | I3      |         |
+| **Execução**      |         |         | I1      | I2      | I3      |
+*Exemplo de ciclo de execução de instruções na arquitetura Harvard*
+
+Neste exemplo, durante o terceiro ciclo, a primeira instrução (I1) está sendo executada, enquanto a segunda (I2) está sendo decodificada e a terceira (I3) está sendo buscada na memória de instruções.
+
+Essa técnica aumenta a quantidade de instruções processadas em determinado intervalo de tempo, proporcionando um melhor aproveitamento dos recursos do processador.
+
+## Processadores Modernos
