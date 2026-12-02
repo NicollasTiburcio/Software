@@ -84,7 +84,6 @@ Na organização dos computadores atuais, o sistema é composto por:
 - **Memória Principal (RAM):** Realiza o trabalho de armazenar os programas e os dados a serem processados.
 - **Placa-Mãe (MB):** Componente que fornece as conexões (barramentos) para o sistema.
 
-
 Este modelo é chamado de arquitetura híbrida, combinando características da arquitetura Harvard internamente no processador, por meio de memórias cache separadas, com características externas da arquitetura Von Neumann, por meio de uma memória principal compartilhada entre instruções e dados.
 
 ## Processadores Modernos
