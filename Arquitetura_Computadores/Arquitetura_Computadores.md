@@ -61,16 +61,30 @@ Entretanto, devido à independência das memórias e de seus respectivos barrame
 
 O *pipelining* é uma técnica de paralelismo que consiste na sobreposição das etapas do ciclo de execução de diferentes instruções, permitindo iniciar o processamento de uma nova instrução antes que a anterior seja concluída.
 
-| Etapa             | Ciclo 1 | Ciclo 2 | Ciclo 3 | Ciclo 4 | Ciclo 5 |
-| ----------------- | ------- | ------- | ------- | ------- | ------- |
-| **Busca**         | I1      | I2      | I3      |         |         |
-| **Decodificação** |         | I1      | I2      | I3      |         |
-| **Execução**      |         |         | I1      | I2      | I3      |
+| Etapa | Ciclo 1 | Ciclo 2 | Ciclo 3 | Ciclo 4 | Ciclo 5 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Busca** | I1 | I2 | I3 | | |
+| **Decodificação** | | I1 | I2 | I3 | |
+| **Execução** | | | I1 | I2 | I3 |
 
 *Exemplo de ciclo de execução de instruções na arquitetura Harvard*
 
 Neste exemplo, durante o terceiro ciclo, a primeira instrução (I1) está sendo executada, enquanto a segunda (I2) está sendo decodificada e a terceira (I3) está sendo buscada na memória de instruções.
 
 Essa técnica aumenta a quantidade de instruções processadas em determinado intervalo de tempo, proporcionando um melhor aproveitamento dos recursos do processador.
+
+### Aplicações dos Modelos em Computadores Modernos
+
+Os computadores modernos não seguem a aplicação de apenas um único modelo teórico, mas sim de uma combinação dos modelos apresentados, buscando a melhor relação entre custo, complexidade e desempenho.
+
+Na organização dos computadores atuais, o sistema é composto por:
+
+- **Processador (CPU):** Agrega em si a UC, a ULA e os registradores.
+- **Memória Cache:** Componente interno da CPU. Possui memórias separadas para instruções e dados, permitindo acessos simultâneos e favorecendo o uso da técnica de *pipelining*.
+- **Memória Principal (RAM):** Realiza o trabalho de armazenar os programas e os dados a serem processados.
+- **Placa-Mãe (MB):** Componente que fornece as conexões (barramentos) para o sistema.
+
+
+Este modelo é chamado de arquitetura híbrida, combinando características da arquitetura Harvard internamente no processador, por meio de memórias cache separadas, com características externas da arquitetura Von Neumann, por meio de uma memória principal compartilhada entre instruções e dados.
 
 ## Processadores Modernos
