@@ -38,16 +38,16 @@ Na fase de síntese do problema, transformamos nosso plano de ação em um algor
 
 Fluxogramas são ferramentas visuais utilizadas para representar uma sequência de passos tomados, descrevendo a lógica para resolver um determinado problema através de símbolos gráficos.
 
-| Símbolo                       | Nome                     | Função                                                                                                    |
+| Símbolo | Nome | Função |
 | :--- | :---: | :--- |
-| ![Terminal](F01.svg)      | Início ou Fim (Terminal) | Representa o ponto de partida e o encerramento do fluxo.                                                  |
-| ![Seta](F02.svg)          | Seta (Linha de Fluxo)    | Indica o caminho e a ordem de execução dos passos.                                                        |
-| ![Retângulo](F03.svg)     | Retângulo (Processo)     | Representa uma ação ou instrução direta (ex: "Colocar a água no fogo").                                   |
-| ![Paralelogramo](F04.svg) | Paralelogramo (I/O)      | Usado para qualquer entrada ou saída de dados genérica.                                                   |
-| ![Losango](F05.svg)       | Losango (Decisão)        | Indica um ponto onde o algoritmo precisa testar uma condição (Geralmente uma pergunta de "Sim" ou "Não"). |
-| ![Circulo](F06.svg)       | Círculo (Conector)       | Conecta caminhos diferentes em um ponto no fluxograma.                                                    |
-| ![Input](F07.svg)         | Entrada manual (Input)   | Representa a inserção manual de dados no programa.                                                        |
-| ![Display](F08.svg)       | Exibição (Display)       | Representa o ponto onde há exibição de informação em um fluxo.                                            |
+| ![Terminal](img/F01.svg) | Início ou Fim (Terminal) | Representa o ponto de partida e o encerramento do fluxo. |
+| ![Seta](img/F02.svg) | Seta (Linha de Fluxo) | Indica o caminho e a ordem de execução dos passos. |
+| ![Retângulo](img/F03.svg) | Retângulo (Processo) | Representa uma ação ou instrução direta (ex: "Colocar a água no fogo"). |
+| ![Paralelogramo](img/F04.svg) | Paralelogramo (I/O) | Usado para qualquer entrada ou saída de dados genérica. |
+| ![Losango](img/F05.svg) | Losango (Decisão) | Indica um ponto onde o algoritmo precisa testar uma condição (Geralmente uma pergunta de "Sim" ou "Não"). |
+| ![Círculo](img/F06.svg) | Círculo (Conector) | Conecta caminhos diferentes em um ponto no fluxograma. |
+| ![Input](img/F07.svg) | Entrada manual (Input) | Representa a inserção manual de dados no programa. |
+| ![Display](img/F08.svg) | Exibição (Display) | Representa o ponto onde há exibição de informação em um fluxo. |                                           |
 
 ### Execução de algoritmos
 
