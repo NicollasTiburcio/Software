@@ -6,34 +6,36 @@ Escolha uma disciplina para acessar sua apostila. Quando houver atividades dispo
 
 ## Disciplinas
 
-### [Algoritmos](./Algoritmos/Algoritmos.md)
+### Algoritmos
 
 Fundamentos de algoritmos, lógica, estruturas de controle e resolução de problemas.
 
-- [Apostila](./Algoritmos/Algoritmos.md)
+- [Apostila](Algoritmos/index.md)
 
 ### Arquitetura e Organização de Computadores
 
 Estudo da organização dos computadores e dos conceitos fundamentais de hardware. *(Em construção.)*
 
-### [Banco de Dados](./Database/Database.md)
+- [Apostila](Arquitetura_Computadores/index.md)
+
+### Banco de Dados
 
 Conceitos de bancos de dados, modelagem e organização de informações. *(Em construção.)*
 
-- [Apostila](./Database/Database.md)
+- [Apostila](Database/index.md)
 
-### [História dos Computadores](./Historia/Historia.md)
+### História dos Computadores
 
 Uma visão da evolução dos computadores e da história da Computação. *(Em construção.)*
 
-- [Apostila](./Historia/Historia.md)
+- [Apostila](Historia/index.md)
 
-### [Lógica](./Logica/Logica.md)
+### Lógica
 
 Fundamentos de algoritmos, lógica, estruturas de controle e resolução de problemas.
 
-- [Apostila](./Logica/Logica.md)
-- [Atividades](./Logica/atividades.md)
+- [Apostila](Logica/index.md)
+- [Atividades](Logica/atividades.md)
 
 ### Programação Orientada a Objetos
 

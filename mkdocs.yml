@@ -7,7 +7,7 @@ edit_uri: edit/main/
 
 docs_dir: docs
 site_dir: ../Software-site
-use_directory_urls: false
+use_directory_urls: true
 
 theme:
   name: material
@@ -50,3 +50,13 @@ exclude_docs: |
   /README.md
   /_config.yml
   /mkdocs.yml
+
+  nav:
+  - Início: index.md
+  - Algoritmos: Algoritmos/index.md
+  - Arquitetura e Organização de Computadores: Arquitetura_Computadores/index.md
+  - Banco de Dados: Database/index.md
+  - História dos Computadores: Historia/index.md
+  - Lógica de Programação:
+      - Apostila: Logica/index.md
+      - Atividades: Logica/atividades.md

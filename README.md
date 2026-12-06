@@ -19,37 +19,29 @@ Para navegar pelos materiais, acesse o [site publicado pelo GitHub Pages](SITE_U
 
 ## Estrutura do repositório
 
-```Text
+```text
 /
+├── .github/
 ├── Algoritmos/
-│   ├── imagens/
-│   ├── Algoritmos.md
-│   └── atividades.md
-├── ArquiteturaComputadores/
-│   ├── imagens/
-│   └── ArquiteturaComputadores.md
+│   └── index.md
+├── Arquitetura_Computadores/
+│   ├── img/
+│   └── index.md
 ├── Database/
-│   ├── imagens/
-│   └── Database.md
+│   ├── img/
+│   └── index.md
 ├── Historia/
-│   ├── imagens/
-│   └── Historia.md
+│   ├── img/
+│   └── index.md
 ├── Logica/
-│   ├── imagens/
 │   ├── atividades.md
-│   └── Logica.md
-├── POO/
-│   ├── imagens/
-│   └── POO.md
-├── Python/
-│   ├── imagens/
-│   └── Python.md
-├── README.md
-├── _config.yml
-└── index.md
+│   └── index.md
+├── index.md
+├── mkdocs.yml
+└── README.md
 ```
 
-Cada disciplina possui sua própria pasta. As imagens utilizadas nas apostilas ficam, quando existentes, na subpasta `imagens/`.
+Cada disciplina possui sua própria pasta. As imagens utilizadas nas apostilas ficam, quando existentes, na subpasta `img/`.
 
 ## Como usar
 
@@ -61,4 +53,4 @@ Encontrou um erro ou tem uma sugestão? Abra uma [issue no repositório](REPOSIT
 
 ## Licença
 
-Defina aqui a licença escolhida para o projeto antes de distribuir ou reutilizar o material. Sem uma licença explícita, não presuma que o conteúdo está liberado para reutilização.
+Sem uma licença explícita, não presuma que o conteúdo está liberado para reutilização.
