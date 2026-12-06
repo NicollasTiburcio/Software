@@ -38,16 +38,28 @@ Na fase de síntese do problema, transformamos nosso plano de ação em um algor
 
 Fluxogramas são ferramentas visuais utilizadas para representar uma sequência de passos tomados, descrevendo a lógica para resolver um determinado problema através de símbolos gráficos.
 
-| Símbolo                     | Nome                     | Função                                                                                                    |
-| --------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------- |
-| Oval                        | Início ou Fim (Terminal) | Representa o ponto de partida e o encerramento do fluxo.                                                  |
-| Seta                        | Seta (Linha de Fluxo)    | Indica o caminho e a ordem de execução dos passos.                                                        |
-| Retângulo                   | Retângulo (Processo)     | Representa uma ação ou instrução direta (ex: "Colocar a água no fogo").                                   |
-| Paralelogramo               | Paralelogramo (I/O)      | Usado para qualquer entrada ou saída de dados genérica.                                                   |
-| Losango                     | Losango (Decisão)        | Indica um ponto onde o algoritmo precisa testar uma condição (Geralmente uma pergunta de "Sim" ou "Não"). |
-| Círculo                     | Círculo (Conector)       | Conecta caminhos diferentes em um ponto no fluxograma.                                                    |
-| Retângulo com canto cortado | Entrada manual           | Representa a inserção manual de dados no programa.                                                        |
-| Pentágono/seta              | Exibição                 | Representa o ponto onde há exibição de informação em um fluxo.                                            |
+| Símbolo                       | Nome                     | Função                                                                                                    |
+| ----------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------- |
+| ![Terminal](F01.svg)      | Início ou Fim (Terminal) | Representa o ponto de partida e o encerramento do fluxo.                                                  |
+| ![Seta](F02.svg)          | Seta (Linha de Fluxo)    | Indica o caminho e a ordem de execução dos passos.                                                        |
+| ![Retângulo](F03.svg)     | Retângulo (Processo)     | Representa uma ação ou instrução direta (ex: "Colocar a água no fogo").                                   |
+| ![Paralelogramo](F04.svg) | Paralelogramo (I/O)      | Usado para qualquer entrada ou saída de dados genérica.                                                   |
+| ![Losango](F05.svg)       | Losango (Decisão)        | Indica um ponto onde o algoritmo precisa testar uma condição (Geralmente uma pergunta de "Sim" ou "Não"). |
+| ![Circulo](F06.svg)       | Círculo (Conector)       | Conecta caminhos diferentes em um ponto no fluxograma.                                                    |
+| ![Input](F07.svg)         | Entrada manual (Input)   | Representa a inserção manual de dados no programa.                                                        |
+| ![Display](F08.svg)       | Exibição (Display)       | Representa o ponto onde há exibição de informação em um fluxo.                                            |
+
+### Execução de algoritmos
+
+O funcionamento de um programa pode ser representado por um modelo composto por três etapas fundamentais: entrada, processamento e saída de dados.
+
+- **Entrada (Input):** consiste no recebimento dos dados necessários para a execução de uma tarefa.
+- **Processamento (Processing):** consiste na manipulação dos dados recebidos por meio de operações aritméticas, lógicas ou outras instruções definidas pelo algoritmo.
+- **Saída (Output):** consiste na disponibilização dos resultados obtidos após o processamento.
+
+Por exemplo, em um programa que calcula a média aritmética de duas notas, a entrada corresponde ao recebimento das notas, o processamento corresponde à soma dos valores e à divisão por dois, e a saída corresponde à apresentação da média calculada.
+
+Esse modelo auxilia na construção de algoritmos, permitindo identificar quais dados são necessários, quais operações devem ser realizadas e quais resultados são esperados.
 
 ## Tipos de Dados
 
