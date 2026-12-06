@@ -39,7 +39,7 @@ Na fase de síntese do problema, transformamos nosso plano de ação em um algor
 Fluxogramas são ferramentas visuais utilizadas para representar uma sequência de passos tomados, descrevendo a lógica para resolver um determinado problema através de símbolos gráficos.
 
 | Símbolo                       | Nome                     | Função                                                                                                    |
-| ----------------------------- | ------------------------ | --------------------------------------------------------------------------------------------------------- |
+| :--- | :---: | :--- |
 | ![Terminal](F01.svg)      | Início ou Fim (Terminal) | Representa o ponto de partida e o encerramento do fluxo.                                                  |
 | ![Seta](F02.svg)          | Seta (Linha de Fluxo)    | Indica o caminho e a ordem de execução dos passos.                                                        |
 | ![Retângulo](F03.svg)     | Retângulo (Processo)     | Representa uma ação ou instrução direta (ex: "Colocar a água no fogo").                                   |
