@@ -137,8 +137,103 @@ sw   t2, res, t3   # Armazena o resultado na memória
 O maior exemplo da arquitetura RISC nos dias de hoje são os processadores ARM.
 
 ## Conjuntos de Instruções (ISA)
-### x86
-### ARM
+
+A ISA (Instruction Set Architecture) é o conjunto de instruções que o processador é capaz de compreender, fornecendo uma arquitetura geral de instruções ("comandos") que podem ser utilizadas para desenvolver softwares e processadores.
+
+Processadores que possuem a mesma arquitetura são capazes de compreender as mesmas instruções, mantendo a compatibilidade entre si, exceto nos casos em que um dos processadores não oferece suporte às extensões utilizadas.
+
+### x86 (1978)
+
+A arquitetura x86 é uma família de conjuntos de instruções baseada no modelo CISC, desenvolvida pela Intel em 1978, com o lançamento do processador Intel 8086.
+
+Sua nomenclatura deriva da terminação numérica dos primeiros processadores dessa família Intel, como o 8086, 80186, 80286, 80386 e 80486.
+
+**Evolução da arquitetura x86**
+
+A arquitetura x86 passou por evoluções ao longo do tempo, modificando-se para trabalhar com registradores maiores, iniciando com o Intel 8086 de 16 bits, passando pelo Intel 80386 de 32 bits, até chegar ao padrão atual de 64 bits.
+
+| Arquitetura | Ano | Processador de referência | Bits |
+| :--- | :---: | :---: | :---: |
+| x86 original | 1978 | Intel 8086 | 16 |
+| IA-32 (x86-32) | 1985 | Intel 80386 | 32 |
+| x86-64 (AMD64) | 2003 | AMD Opteron | 64 |
+
+*Tabela de evolução da arquitetura*
+
+**Características da arquitetura x86**
+
+- **Instruções complexas:** É baseada na arquitetura CISC, seguindo o padrão de instruções complexas.
+- **Tamanho variável das instruções:** As instruções possuem tamanhos variáveis em bits.
+- **Acesso à memória:** Permite instruções que operam diretamente com valores na memória.
+- **Registradores:** Possui um conjunto de registradores para dados, controle e endereços.
+- **Extensões do conjunto de instruções:** Permite a incorporação de novas instruções na forma de extensões, sem comprometer o conjunto central.
+
+**Retrocompatibilidade**
+
+Uma das características centrais da arquitetura x86 é a retrocompatibilidade. Os processadores x86-64 são capazes de executar instruções desenvolvidas para o x86 original, sem necessariamente serem capazes de executar softwares desenvolvidos para versões anteriores da arquitetura, como a de 16 bits. Isso acontece porque não só o processador deve ser capaz de executar essas instruções, como também o próprio sistema operacional (ambiente de execução) deve permitir a execução desses softwares.
+
+**Aplicações**
+
+A arquitetura x86 é amplamente adotada em dispositivos modernos, como desktops, servidores e workstations, enquanto outras arquiteturas predominam em dispositivos móveis e de baixo consumo.
+
+### ARM (1985)
+
+A arquitetura ARM (Advanced RISC Machines) foi desenvolvida pela Acorn Computers, implementando a filosofia RISC. Seu primeiro chip foi desenvolvido em 1985, chamado ARM1, cuja sigla significava "Acorn RISC Machine", denominação que posteriormente seria modificada para a que conhecemos hoje.
+
+**Evolução da arquitetura ARM**
+
+A arquitetura ARM surgiu com registradores de 32 bits, evoluindo até o padrão de 64 bits, presente originalmente na ARMv8-A, que se tornaria a base para os processadores modernos presentes em muitos sistemas embarcados.
+
+| Arquitetura | Ano da arquitetura | Processador de referência | Bits |
+| :---: | :---: | :---: | :---: |
+| ARMv1 | 1985 | ARM1 | 32 |
+| ARMv7-A | 2005 | Cortex-A8 | 32 |
+| ARMv8-A | 2011 | Cortex-A53 | 32/64 |
+| ARMv9-A | 2021 | Cortex-X2 | 64 |
+
+*Tabela de evolução da arquitetura*
+
+**Características da arquitetura ARM**
+
+- **Instruções simples:** É baseada na arquitetura RISC, seguindo o princípio de instruções simples.
+- **Tamanho das instruções:** No modelo clássico, utiliza instruções de tamanho fixo de 32 bits.
+- **Acesso à memória:** Segue o modelo de implementação Load/Store, que limita as operações aritméticas e lógicas apenas aos dados que estão nos registradores. Para a realização dessas operações, os dados são carregados nos registradores (Load), e o resultado é posteriormente armazenado na memória (Store).
+- **Registradores:** Possui modelos com registradores de 32 ou 64 bits, permitindo, quando disponível, operar com dados de 64 bits enquanto executa instruções de tamanho fixo de 32 bits.
+- **Extensões do conjunto de instruções:** Permite a incorporação de novas instruções na forma de extensões, como as destinadas à criptografia.
+
+**Conjuntos de instruções**
+
+A arquitetura ARM possui diferentes conjuntos de instruções, desenvolvidos ao longo de sua evolução:
+
+| Conjunto de instruções | Tamanho das instruções | Registradores |
+| :---: | :---: | :---: |
+| A32 (ARM) | 32 bits | 32 bits |
+| T32 (Thumb) | 16 ou 32 bits | 32 bits |
+| A64 | 32 bits | 64 bits |
+
+*Tabela de conjuntos de instruções*
+
+Devemos distinguir o tamanho das instruções do tamanho dos registradores. Um processador que possui instruções de 32 bits pode trabalhar com dados de 64 bits, desde que os registradores comportem as operações.
+
+**Perfis da arquitetura ARM**
+
+A arquitetura ARM é dividida em três perfis, destinados a atender diferentes necessidades computacionais:
+
+- **A (Application):** Focado em dispositivos de propósito geral, como computadores, servidores e smartphones.
+- **R (Real-Time):** Focado em sistemas que operam em tempo real, como drones e equipamentos médicos.
+- **M (Microcontroller):** Focado em sistemas embarcados e microcontroladores, visando à eficiência e ao baixo consumo.
+
+**Retrocompatibilidade**
+
+A arquitetura ARM possui mecanismos de retrocompatibilidade entre suas diferentes gerações. A arquitetura ARMv8-A, por exemplo, introduziu um conjunto de instruções para operações de 64 bits, preservando também o suporte aos conjuntos de instruções de 32 bits.
+
+Entretanto, diferentemente do que ocorre tradicionalmente na arquitetura x86, nem todos os processadores ARM de 64 bits oferecem suporte à execução de programas desenvolvidos para a arquitetura de 32 bits.
+
+Dessa forma, a retrocompatibilidade depende tanto dos conjuntos de instruções implementados pelo processador quanto do ambiente de execução fornecido pelo sistema operacional.
+
+**Aplicações**
+
+A arquitetura ARM é amplamente adotada em dispositivos de baixo consumo energético, dispositivos móveis, microcontroladores e sistemas embarcados, estando também presente em desktops, workstations, notebooks e servidores.
 
 ## Processadores Modernos
 ### Estrutura e Funcionamento
