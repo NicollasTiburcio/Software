@@ -19,7 +19,7 @@ Criada por volta de 1940 por John von Neumann, tornou-se o modelo-base dos compu
 - **Unidades de Entrada e Saída (I/O):** Gerenciam a transferência de dados entre o computador e os periféricos externos, como teclados (Input) e monitores (Output).
 - **Estrutura de Interconexão:** Conjunto de caminhos, como o **barramento do sistema**, dividido em linhas de dados, de endereço e de controle, destinadas à transferência de dados entre os componentes.
 
-![Modelo conceitual da arquitetura Von Neumann](imagens/Von_Neumann.png)
+![Modelo conceitual da arquitetura Von Neumann](img/Von_Neumann.png)
 *Modelo Conceitual Von Neumann*
 
 **Ciclo de execução de Von Neumann**
@@ -44,7 +44,7 @@ Sua estrutura apresenta os mesmos componentes básicos do modelo Von Neumann, di
 - **Memória de Dados:** Armazena os dados utilizados durante a execução dos programas.
 - **Estrutura de Interconexão:** Conjunto de barramentos independentes, destinados à transferência de instruções e dados entre o processador e suas respectivas memórias.
 
-![Modelo conceitual da arquitetura Harvard](imagens/Harvard.png)
+![Modelo conceitual da arquitetura Harvard](img/Harvard.png)
 *Modelo conceitual Harvard*
 
 **Ciclo de execução de Harvard**
